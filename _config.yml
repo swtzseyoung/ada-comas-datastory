@@ -1,9 +1,7 @@
-theme: jekyll-theme-minimal
+theme: Same Joke, Different Verdicts?
 title: ADA Template Website
-description: A template website for ADA
+description: What crowd ratings of New Yorker captions can and can't tell us
 show_downloads: True
 navigation:
   - title: Home
     url: /
-  - title: Example
-    url: example
