@@ -55,7 +55,7 @@ We tried several ways of handing out votes:
 
 Here is one simulated race between two identical copies under the adaptive rule:
 
-<iframe src="assets/plots/toy_race.html" width="100%" height="450" frameborder="0"></iframe>
+<iframe src="assets/plots/toy_race.html" width="100%" height="520" frameborder="0"></iframe>
 
 *Two identical copies start level. One gets a few good ratings early, gets shown more, and pulls away. (Simulation)*
 
@@ -63,7 +63,7 @@ Here is one simulated race between two identical copies under the adaptive rule:
 
 Does the adaptive rule reproduce the "more votes, higher score" pattern?
 
-<iframe src="assets/plots/who_wins.html" width="100%" height="450" frameborder="0"></iframe>
+<iframe src="assets/plots/who_wins.html" width="100%" height="500" frameborder="0"></iframe>
 
 *With random voting, the more-voted copy wins half the time. The adaptive rule gets it right 97% of the time, close to the 98% we observe. (Observed vs simulation)*
 
@@ -73,7 +73,7 @@ Yes, almost exactly. With random voting, the copy with more votes wins only half
 
 What about the size of the gap?
 
-<iframe src="assets/plots/gap_observed_vs_simulated.html" width="100%" height="450" frameborder="0"></iframe>
+<iframe src="assets/plots/gap_observed_vs_simulated.html" width="100%" height="540" frameborder="0"></iframe>
 
 *Every simulated model produces smaller gaps than we observe. (Observed vs simulation)*
 
