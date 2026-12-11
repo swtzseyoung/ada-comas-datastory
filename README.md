@@ -10,9 +10,11 @@ There's a twist: the contest doesn't show every caption to the same number of pe
 
 <iframe src="assets/plots/votes_per_caption.html" width="100%" height="450" frameborder="0"></iframe>
 
-*In a typical contest, a few captions collect most of the votes. In contests 635 to 659, every caption got about the same number. (Observed data)*
+*In contests 635 to 659, almost every caption got close to the average number of votes. In contest 587, a few captions got dozens of times more than the average. (Observed data)*
 
-So a caption's average score decides whether it has a chance. But how much can we trust that number?
+Not every contest worked this way. In contests 635 to 659, every caption got about the same number of votes. Those contests would be the cleanest place to compare identical captions, but nobody submitted the same caption twice there, so we can't use them to answer our questions.
+
+So in most contests, a caption's average score decides whether it gets seen at all. But how much can we trust that number?
 
 ## Same caption, different ratings
 
@@ -24,7 +26,7 @@ Two people submitted it, word for word. One copy was rated by **1,566** people a
 
 Same joke, same cartoon, same week. One copy looks like a contender, the other like a flop.
 
-It isn't a one-off. We found **10,260 pairs** of identical captions in **78 contests**. Most gaps are much smaller than this one: the typical pair is **0.068 points** apart on the 1-to-3 scale (95% confidence interval 0.061 to 0.074). But almost every pair is at least a little apart, and some are far apart.
+It isn't a one-off. We found **10,260 pairs** of identical captions in **78 contests**. Most gaps are much smaller than this one: the typical pair is **0.068 points** apart on the 1-to-3 scale (95% confidence interval 0.061 to 0.074). But about nine in ten pairs end up with different scores, and some are far apart.
 
 <iframe src="assets/plots/gap_distribution.html" width="100%" height="450" frameborder="0"></iframe>
 
@@ -42,7 +44,7 @@ The more unequal the attention, the bigger the gap. When the two copies got simi
 
 *The more unequal the number of votes, the further apart the two copies end up. (Observed data)*
 
-That looks like the voting algorithm at work. But it could also be a coincidence of what we happen to see. To find out, we need a contest where we know for sure that the two copies are equally funny.
+That looks like the voting algorithm at work. But the pattern alone can't tell us which way it goes: did the better-rated copy get more votes, or did more votes push its score apart? To find out, we need a contest where we know for sure that the two copies are equally funny.
 
 ## A contest inside the computer
 
