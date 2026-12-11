@@ -36,9 +36,9 @@ It isn't a one-off. We found **10,260 pairs** of identical captions in **78 cont
 
 Go back to *"I don't get it."* The copy that scored higher was also the one that got far more votes. That's the rule, not the exception: in **98% of pairs**, the copy with more votes has the higher score (not counting ties).
 
-The more unequal the attention, the bigger the gap. When both copies got about the same number of votes, they're typically **0.015 points** apart. When one got far more than the other, the typical gap is **0.177**, more than ten times larger.
+The more unequal the attention, the bigger the gap. When the two copies got similar numbers of votes (at most 25% apart), they're typically **0.03 points** apart. When one copy got more than ten times as many votes as the other, the typical gap is **0.35**, more than ten times larger.
 
-<iframe src="assets/plots/gap_by_exposure.html" width="100%" height="450" frameborder="0"></iframe>
+<iframe src="assets/plots/gap_by_exposure.html" width="100%" height="520" frameborder="0"></iframe>
 
 *The more unequal the number of votes, the further apart the two copies end up. (Observed data)*
 
