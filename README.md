@@ -97,18 +97,20 @@ Take *"My theory is evolving."* from contest 612. Both copies scored about **1.3
 
 Is that unusual, or just what chance and the voting algorithm produce anyway?
 
-<iframe src="assets/plots/rq3_result.html" width="100%" height="450" frameborder="0"></iframe>
+<iframe src="assets/plots/rq3_result.html" width="100%" height="540" frameborder="0"></iframe>
 
-*[TBD: one-line takeaway of the RQ3 result.] (Observed vs simulation)*
+*Real pairs differ in how their votes are split about as much as simulated pairs do. (Observed vs simulation, 3,697 pairs)*
 
-**RQ3. Do copies with similar average scores still differ in how their votes are split, by more than chance and the contest's voting algorithm would produce?** [TBD: one or two sentences once the Step 3 result is in.]
+Mostly, it's chance. We looked at 3,697 pairs of identical captions whose averages are within 0.05 of each other, with at least 20 votes on each copy. Their vote splits do differ, but the typical difference is small, and it's about the same in our simulated contests, random or adaptive. *"My theory is evolving."* is one of the rare pairs with a large difference, not the rule.
+
+**RQ3. Do copies with similar average scores still differ in how their votes are split, by more than chance and the contest's voting algorithm would produce?** No. Their splits differ, but no more than chance and the voting algorithm already produce.
 
 ## What we take away
 
 1. **The same joke doesn't get the same score.** Identical captions are typically about 0.07 points apart, and some are much further apart.
 2. **The voting algorithm decides who wins.** The copy that gets shown more almost always ends up ahead, and a simulated adaptive contest reproduces that almost perfectly.
 3. **But it doesn't explain the whole gap.** Even with identical copies and an adaptive algorithm, about a fifth of the typical gap is left over.
-4. **Averages hide differences.** [TBD: RQ3 takeaway.]
+4. **Equal averages don't hide much more.** When two copies end up with the same average, their votes are split about as differently as chance would predict.
 
 For a reader, that means a caption's score is a useful signal, but it carries some luck from how early votes fell and how much attention followed.
 
@@ -118,12 +120,12 @@ For a reader, that means a caption's score is a useful signal, but it carries so
 - **Our simulation is simplified.** We don't know the exact algorithm or settings the contest used. Our adaptive rule is tuned to match how votes were spread, so it shows what such a rule *can* produce, not what happened to any specific caption.
 - **Exact copies are rare.** They appear in only 78 contests, almost all between 542 and 619, so our results describe that period.
 - **What's left over is unexplained.** The fifth of the gap that our models miss could come from changes over time, from voters who differ between copies, or from details of the real algorithm. Our data can't tell these apart.
-- **Same joke, other words.** [TBD: one line if RQ4 is dropped, e.g. "We also wanted to compare reworded versions of the same joke, but couldn't validate the matches in time."]
+- **Same joke, other words.** [TBD after the TA session: one line if RQ4 is dropped, e.g. "We also wanted to compare reworded versions of the same joke, but couldn't validate the matches in time." If RQ4 is kept, replace this with a short section before "What we take away".]
 
 ## For the curious
 
 Every number here comes with its denominator and, where it applies, a confidence interval that resamples whole contests. The full methods, the maths of the simulation and the code are in our [project repository](https://github.com/epfl-ada/ada2026-ada-2026-project-group-1), in `results.ipynb`.
 
-*Data: [New Yorker Caption Contest dataset](https://nextml.github.io/caption-contest-data/) (Jain et al.; Zhang et al., 2024).*
+*Data: [New Yorker Caption Contest dataset](https://nextml.github.io/caption-contest-data/); [Zhang et al. (2024)](https://arxiv.org/abs/2406.10522).*
 
 *Team COMAS: Ons, Miray, Amine, Cihan, Seyoung.*
