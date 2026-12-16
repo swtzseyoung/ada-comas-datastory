@@ -44,12 +44,13 @@ nav a { display: inline-flex; align-items: center; min-height: 2.75rem; text-dec
 nav a, .stage nav a { color: var(--house-soft); }
 nav a:hover { color: var(--house-text); text-decoration: underline; }
 h1 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); line-height: 1.02; max-width: 14ch; }
-.lead { font-size: clamp(1.1rem, 1.6vw, 1.3rem); line-height: 1.5; max-width: 34rem; margin-top: .9rem; color: var(--house-soft); }
+.lead { font-size: clamp(1.05rem, 1.5vw, 1.2rem); line-height: 1.5; max-width: 36rem; margin-top: .9rem; color: var(--house-soft); }
 /* Opening: the cartoon and its caption carry the first screen; the two verdicts sit beside them. */
 .opening { display: grid; gap: 1.4rem; padding-top: clamp(.5rem, 2vw, 1.5rem); }
-.puzzle .cartoon { margin: 0; max-width: 40rem; }
+.puzzle .cartoon { margin: 0; max-width: 24rem; }
 .puzzle .cartoon img { padding: .6rem; }
-.hero-caption { font-size: clamp(1.5rem, 3vw, 2.3rem); line-height: 1.15; text-align: left; margin-top: 1rem; max-width: 22ch; }
+.hero-caption { font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.2; text-align: left; margin-top: .9rem; max-width: 24rem; }
+.verdicts-intro { color: var(--house-soft); margin-bottom: .4rem; }
 /* Public build without the drawing: the caption carries the opening. */
 .puzzle:not(:has(img)) { display: flex; flex-direction: column; }
 .puzzle:not(:has(img)) .hero-caption { order: -1; font-size: clamp(2.1rem, 4.6vw, 3.6rem); margin: 0 0 1.4rem; max-width: 16ch; }
@@ -233,7 +234,7 @@ footer ul { padding-left: 1.1rem; margin-top: .9rem; }
 footer li { padding-block: .2rem; }
 
 @media (min-width: 1020px) {
-  .opening { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-areas: "puzzle title" "puzzle verdicts"; grid-template-rows: auto 1fr; column-gap: 3.5rem; row-gap: 1.6rem; }
+  .opening { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-areas: "title puzzle" "verdicts puzzle"; grid-template-rows: auto 1fr; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 3.5rem; row-gap: 1.6rem; }
   .opening-title { grid-area: title; }
   .puzzle { grid-area: puzzle; }
   .verdicts { grid-area: verdicts; }
@@ -269,3 +270,32 @@ details .table-region + p { margin-top: 1.25rem; }
 details p, details figcaption { max-width: 37rem; }
 .centre-chart { margin-top: 1rem; }
 .centre-controls { margin-top: 1.4rem; }
+
+/* Opening, version 6: title and question left, cartoon right, then the two copies as cards. */
+.intro { display: grid; gap: 1.6rem; padding-top: clamp(.5rem, 2vw, 1.5rem); align-items: center; }
+.kicker { font: 400 clamp(1.25rem, 2.2vw, 1.6rem)/1.3 var(--display); color: var(--seat-high); margin-top: 1rem; max-width: 30rem; }
+.intro .lead { margin-top: 1rem; }
+.intro-cartoon { margin: 0; max-width: 26rem; justify-self: center; }
+.intro-cartoon figcaption { color: var(--house-soft); font-size: .8125rem; }
+.cards { display: grid; gap: 1rem; margin-top: 2.2rem; align-items: stretch; }
+.card { background: var(--page); color: var(--ink); border-radius: 14px; padding: 1.2rem 1.4rem 1.3rem; border-top: 8px solid var(--accent); }
+.card-a { --accent: var(--seat-high); }
+.card-b { --accent: var(--seat-mid); }
+.card-label { font-size: .8125rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6b5a78; }
+.card-caption { font: 400 clamp(1.15rem, 1.9vw, 1.4rem)/1.25 var(--display); margin: .4rem 0 1rem; }
+.meter { position: relative; height: .8rem; background: #ece6f1; border-radius: 999px; overflow: hidden; }
+.meter span { position: absolute; inset: 0 auto 0 0; width: calc(var(--v) * 100%); background: var(--accent); border-radius: 999px; }
+.card-b .meter span { background: #d9668f; }
+.meter-ends { display: flex; justify-content: space-between; font-size: .75rem; color: #6b5a78; margin-top: .3rem; }
+.card-score { margin-top: .6rem; color: #6b5a78; }
+.card-score strong { font: 400 clamp(2.2rem, 4vw, 3rem)/1 var(--display); color: var(--ink); margin-right: .35rem; }
+.versus { align-self: center; justify-self: center; font: 400 2.4rem/1 var(--display); color: var(--seat-high); }
+.rate-row { margin-top: 1.6rem; }
+.rate-row .you-rate { margin-top: 0; }
+@media (min-width: 760px) {
+  .cards { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); column-gap: 1.4rem; }
+}
+@media (min-width: 1020px) {
+  .intro { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); column-gap: 3.5rem; }
+  .intro + .cards + .rate-row + .hero, .rate-row + .hero { padding-top: 3rem; }
+}
