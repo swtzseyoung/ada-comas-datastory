@@ -304,3 +304,33 @@ footer ul { padding-left: 1.1rem; } footer li { padding-block: .2rem; }
 @media (max-width: 760px) { .flash { scale: .62; } .flash:nth-child(odd) { left: auto; right: -1rem; top: -1.6rem; } .flash:nth-child(even) { left: -1rem; right: auto; top: -1.6rem; } .moving .steps p { font-size: .9375rem; padding: .7rem .9rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .room path { transition: none; } button { transition: none; } }
 @media (forced-colors: active) { .key i, .room path, .bars i, .tally-row i { forced-color-adjust: none; } }
+
+/* Alluvial chart: repeat ratings */
+.flow-sub { margin-top: .4rem; color: var(--soft); max-width: 44rem; }
+.plate path.flow { fill: var(--low); transition: opacity .2s; }
+.plate path.flow.from-mid { fill: var(--mid); }
+.plate path.flow.from-high { fill: var(--high); }
+.plate path.flow.same { opacity: .3; }
+.alluvial svg:has(path.flow:hover, path.flow:focus) path.flow { opacity: .15; }
+.alluvial svg:has(path.flow:hover, path.flow:focus) path.flow:is(:hover, :focus) { opacity: 1; outline: none; stroke: var(--ink); stroke-width: 1; }
+.flow-say { margin-top: .8rem; min-height: 1.6em; font: 700 .9375rem var(--chart); }
+
+/* Attention by contest */
+.attention .att-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1rem; font: .875rem var(--chart); }
+.att-chips button { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .8rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; cursor: pointer; }
+.att-chips button[aria-pressed="true"] { border-color: var(--ink); font-weight: 700; }
+.att-chips i { width: .7rem; height: .7rem; border-radius: 50%; }
+.att-first, i.att-first { fill: var(--ink); background: var(--ink); }
+.att-second, i.att-second { fill: var(--model); background: var(--model); }
+.att-even, i.att-even { fill: #2f7d5b; background: #2f7d5b; }
+.att-other, i.att-other { fill: #cfcfca; background: #cfcfca; }
+.attention rect.att { transition: opacity .2s; }
+.attention[data-only="first"] rect.att:not(.att-first),
+.attention[data-only="second"] rect.att:not(.att-second),
+.attention[data-only="even"] rect.att:not(.att-even),
+.attention[data-only="other"] rect.att:not(.att-other) { opacity: .15; }
+.attention rect.att:hover { opacity: 1; stroke: var(--ink); stroke-width: .6; }
+.att-equal { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.plate path.att-bracket { fill: none; stroke: var(--dark-gold); stroke-width: 1.5; }
+.att-lead { stroke: var(--ink); stroke-width: 1; }
+@media (max-width: 700px) { .attention .att-chips { font-size: .75rem; gap: .3rem; } .att-chips button { padding: .15rem .55rem; } }
