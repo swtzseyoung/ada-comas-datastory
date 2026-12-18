@@ -42,6 +42,7 @@ main:focus { outline: none; }
 /* Opening: the page starts as the contest itself */
 .masthead { text-align: center; padding: 1.4rem 1.25rem 0; }
 .strap { font-style: italic; font-size: .9375rem; color: var(--soft); text-wrap: balance; }
+.tagline { font-size: clamp(1.05rem, 2vw, 1.3rem); max-width: 36rem; margin: -.2rem auto 1.3rem; }
 h1 { font-size: clamp(2.5rem, 6.6vw, 5.6rem); line-height: 1; margin: .9rem auto 1.1rem; }
 nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.5rem; border-block: 1px solid var(--ink); max-width: 60rem; margin-inline: auto; font: .9375rem var(--chart); }
 nav a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
@@ -334,3 +335,5 @@ footer ul { padding-left: 1.1rem; } footer li { padding-block: .2rem; }
 .plate path.att-bracket { fill: none; stroke: var(--dark-gold); stroke-width: 1.5; }
 .att-lead { stroke: var(--ink); stroke-width: 1; }
 @media (max-width: 700px) { .attention .att-chips { font-size: .75rem; gap: .3rem; } .att-chips button { padding: .15rem .55rem; } }
+
+.takeaway { font: 400 clamp(1.3rem, 2.6vw, 1.7rem)/1.35 var(--display); margin-top: 1.8rem; text-wrap: balance; }
